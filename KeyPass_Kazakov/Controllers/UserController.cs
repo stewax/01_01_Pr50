@@ -1,9 +1,9 @@
-﻿using KeyPass_Kazakov.Classes;
-using KeyPass_Kazakov.Models;
+﻿using KeyPass_Osennikov.Classes;
+using KeyPass_Osennikov.Models;
 using Microsoft.AspNetCore.Mvc;
 using BCrypt.Net;
 
-namespace KeyPass_Kazakov.Controllers
+namespace KeyPass_Osennikov.Controllers
 {
     [Route("/user")]
     public class UserController : Controller

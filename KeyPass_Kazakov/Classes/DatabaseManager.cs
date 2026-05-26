@@ -1,7 +1,7 @@
-﻿using KeyPass_Kazakov.Models;
+﻿using KeyPass_Osennikov.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace KeyPass_Kazakov.Classes
+namespace KeyPass_Osennikov.Classes
 {
     public class DatabaseManager : DbContext
     {

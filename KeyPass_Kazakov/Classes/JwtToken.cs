@@ -4,9 +4,9 @@ using System.Security.Claims;
 using System.Text;
 using Microsoft.IdentityModel.Tokens;
 // ВАЖНО: Добавьте пространство имен, где лежит ваш класс User
-using KeyPass_Kazakov.Models;
+using KeyPass_Osennikov.Models;
 
-namespace KeyPass_Kazakov.Classes
+namespace KeyPass_Osennikov.Classes
 {
     public class JwtToken
     {

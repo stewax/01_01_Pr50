@@ -1,17 +1,17 @@
 <?xml version="1.0"?>
 <doc>
     <assembly>
-        <name>KeyPass_Kazakov</name>
+        <name>KeyPass_Osennikov</name>
     </assembly>
     <members>
-        <member name="M:KeyPass_Kazakov.Controllers.StorageController.Get(System.String)">
+        <member name="M:KeyPass_Osennikov.Controllers.StorageController.Get(System.String)">
             <summary>
             Получение записей хранилища для пользователя
             </summary>
             <param name="token">JWT токен из заголовка запроса</param>
             <returs>Список записей хранилища в формате DTO(без информации о пользователе)</returs>
         </member>
-        <member name="M:KeyPass_Kazakov.Controllers.StorageController.Add(System.String,KeyPass_Kazakov.Models.Storage)">
+        <member name="M:KeyPass_Osennikov.Controllers.StorageController.Add(System.String,KeyPass_Osennikov.Models.Storage)">
             <summary>
             Добвление новой записи в хранилище
             </summary>
@@ -19,7 +19,7 @@
             <param name="storage">Данные новой записи (JSON в теле запроса)</param>
             <returns>Добавленная запись</returns>
         </member>
-        <member name="M:KeyPass_Kazakov.Controllers.StorageController.Update(System.String,KeyPass_Kazakov.Models.Storage)">
+        <member name="M:KeyPass_Osennikov.Controllers.StorageController.Update(System.String,KeyPass_Osennikov.Models.Storage)">
             <summary>
             Обновление существующей записи
              </summary>
@@ -27,7 +27,7 @@
              <param name="storage">Обновленные данные записи</param>
              <returns>Обновленная запись</returns>
         </member>
-        <member name="M:KeyPass_Kazakov.Controllers.StorageController.Delete(System.String,System.Int32)">
+        <member name="M:KeyPass_Osennikov.Controllers.StorageController.Delete(System.String,System.Int32)">
             <summary>
             Удаление существующей записи
              </summary>
@@ -35,7 +35,7 @@
              <param name="id">ID Удаляемой  записи</param>
              <returns>Статус выполнения операции</returns>
         </member>
-        <member name="M:KeyPass_Kazakov.Controllers.UserController.Login(System.String,System.String)">
+        <member name="M:KeyPass_Osennikov.Controllers.UserController.Login(System.String,System.String)">
             <summary>
             Метод для аутентификации
             </summary>
@@ -43,7 +43,7 @@
             <param name="password">Пароль</param>
             <returns> JWT токен или код ошибки</returns>
         </member>
-        <member name="M:KeyPass_Kazakov.Controllers.UserController.Register(System.String,System.String)">
+        <member name="M:KeyPass_Osennikov.Controllers.UserController.Register(System.String,System.String)">
             <summary>
             Метод для регистрации
             </summary>

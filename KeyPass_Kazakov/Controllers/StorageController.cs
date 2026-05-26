@@ -1,8 +1,8 @@
-﻿using KeyPass_Kazakov.Classes;
-using KeyPass_Kazakov.Models;
+﻿using KeyPass_Osennikov.Classes;
+using KeyPass_Osennikov.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace KeyPass_Kazakov.Controllers
+namespace KeyPass_Osennikov.Controllers
 {
     [Route("/storage")]
     public class StorageController : Controller

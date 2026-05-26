@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace KeyPass_Kazakov.Models
+namespace KeyPass_Osennikov.Models
 {
     public class User
     {

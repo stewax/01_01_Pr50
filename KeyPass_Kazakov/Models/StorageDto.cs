@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace KeyPass_Kazakov.Models
+namespace KeyPass_Osennikov.Models
 {
     public class StorageDto
     {
